@@ -60,4 +60,16 @@ Compare and contrast these two options. Which would _you_ choose and why? What a
 
 ### Response
 
-Add your response here...
+Objects are unordered collections of key-value pairs. Each key is a string (or a Symbol) that uniquely identifies a value. They are ideal for representing entities with distinct properties.
+```
+const person = {
+  name: "Alice",
+  age: 30,
+  city: "New York"
+};
+```
+Arrays are ordered, indexed collections of values. Each value is associated with a numerical index, starting from 0. They are suitable for lists of similar items where order matters.
+```
+const fruits = ["apple", "banana", "orange"];
+```
+Both of these methods are slightly similar but I prefer to use objects due to the fact that they are great for labeling smaller elements within a greater value. Objects are also just better for recording key/value pairs like in this prompt. That is why I would use objects over arrays for the question.
